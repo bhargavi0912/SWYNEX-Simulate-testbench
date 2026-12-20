@@ -1,15 +1,9 @@
 # SWYNEX-Simulate-testbench
 # SWYNEX Task 3: Simulate Testbench — Digital Controller
 
-**Intern ID:** SWX-2026-008990  
-**Internship:** VLSI Design Internship  
-**Curriculum:** Curriculum V2 / Task 03  
-**Project:** Digital Controller (Simulated Project)  
-**Task:** Simulate testbench
 
----
 
-## 1. Overview
+ 1. Overview
 This repository contains the testbench simulation, original input datasets, validation evidence, and documentation for **Task 3: Simulate testbench** of the SWYNEX VLSI Design Internship. It builds on the baseline digital controller design from Task 2 to simulate testbench cases and compare expected versus observed outputs.
 
 ---
